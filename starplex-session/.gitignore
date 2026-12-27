@@ -1,0 +1,4 @@
+# Claude Code writes these when it loads the mod: the API types for the
+# editor, and a tsconfig.json extending them.
+.claude-plugin/types/
+tsconfig.json
