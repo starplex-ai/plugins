@@ -1,0 +1,12 @@
+{
+  "name": "starplex",
+  "owner": { "name": "Starplex AI" },
+  "description": "Starplex AI plugins for Claude Code.",
+  "plugins": [
+    {
+      "name": "starplex-session",
+      "source": "./starplex-session",
+      "description": "Names the session after its Starplex item and shows where it is up to above the prompt"
+    }
+  ]
+}
