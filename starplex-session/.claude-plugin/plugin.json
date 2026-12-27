@@ -1,1 +1,1 @@
-{ "name": "starplex-session", "version": "0.1.1", "author": { "name": "Starplex" }, "description": "Names the session after its Starplex item and shows where it is up to above the prompt", "types": "./types/index.d.ts" }
+{ "name": "starplex-session", "version": "0.1.0", "author": { "name": "Starplex" }, "description": "Names the session after its Starplex item and shows where it is up to above the prompt", "types": "./types/index.d.ts" }
